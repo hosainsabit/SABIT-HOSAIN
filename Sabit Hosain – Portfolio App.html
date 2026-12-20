@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sabit Hosain</title>
+<meta name="claude:search" content="Mobile app-style portfolio of Sabit Hosain, an operations manager and English graduate from Chattogram, Bangladesh. A bottom tab bar switches between profile, experience, education, skills and contact screens. Works on phones and can be added to the home screen. Similar to a digital business card or CV app.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F4E79">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sabit Hosain">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF0F2; --card:#fff; --ink:#101820; --muted:#4D5B68; --rule:#C3CDD5; --blue:#1F4E79; --accent:#E4571B; --on-accent:#fff;
+  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,serif;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0F1A24;--card:#16242F;--ink:#E8EDF1;--muted:#9FB0BE;--rule:#2B3B49;--blue:#7DB2E0;--accent:#FF7A3D;--on-accent:#0F1A24;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0F1A24;--card:#16242F;--ink:#E8EDF1;--muted:#9FB0BE;--rule:#2B3B49;--blue:#7DB2E0;--accent:#FF7A3D;--on-accent:#0F1A24;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{box-sizing:border-box}
+body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);display:flex;flex-direction:column;max-width:34rem;margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+main{flex:1;overflow-y:auto;padding:1.5rem 1.25rem 2rem;-webkit-overflow-scrolling:touch}
+.view{display:none}
+.view.on{display:block}
+h1{font:800 clamp(3rem,16vw,4.5rem)/.9 var(--head);letter-spacing:-.035em;margin:1rem 0 1rem}
+h2{font:800 1.9rem/1.1 var(--head);letter-spacing:-.02em;margin:.5rem 0 1.25rem}
+.role{font:700 1.25rem/1.3 var(--head);color:var(--blue);margin:0 0 1rem}
+.muted{color:var(--muted)}
+.btn{display:block;width:100%;font:700 1rem var(--head);padding:.95rem 1.2rem;border:2px solid var(--ink);background:transparent;color:var(--ink);text-decoration:none;text-align:center;margin-top:.7rem;cursor:pointer;border-radius:0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.card{background:var(--card);border:1px solid var(--rule);padding:1rem 1.1rem;margin-bottom:.8rem}
+.card h3{font:700 1.15rem/1.3 var(--head);margin:0}
+.card p{margin:.15rem 0 0;color:var(--muted)}
+.date{font:700 .9rem var(--head);color:var(--accent);margin-bottom:.15rem}
+.now{border-left:5px solid var(--accent)}
+.row{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-top:1px solid var(--rule)}
+.row:first-of-type{border-top:0}
+.row b{font-family:var(--head)}
+.row span{color:var(--muted);text-align:right}
+.sub{font:700 1.1rem var(--head);color:var(--blue);margin:1.5rem 0 .5rem}
+nav{display:flex;background:var(--card);border-top:1px solid var(--rule)}
+nav button{flex:1;background:none;border:0;color:var(--muted);font:700 .75rem var(--head);padding:.6rem .1rem .7rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:.2rem;border-top:3px solid transparent}
+nav button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav button[aria-current="page"]{color:var(--accent);border-top-color:var(--accent)}
+#msg{min-height:1.5rem;font:700 .95rem var(--head);color:var(--blue);margin-top:.6rem;text-align:center}
+@media (prefers-reduced-motion:no-preference){.view.on{animation:in .18s ease-out}@keyframes in{from{opacity:.4}to{opacity:1}}}
+</style>
+</head>
+<body>
+<main id="main">
+  <section class="view" id="v-home" aria-label="Profile">
+    <h1>Sabit<br>Hosain</h1>
+    <p class="role">Operations Manager and English graduate</p>
+    <p class="muted">I work across operations, marketing and teaching. I stay calm under pressure, communicate clearly in multicultural teams, and use Microsoft Office, data organization and Adobe design tools to help teams reach their goals.</p>
+    <a class="btn primary" href="mailto:sabithosain3@gmail.com">Email me</a>
+    <a class="btn" href="tel:+8801952422679">Call +880 1952 422679</a>
+  </section>
+
+  <section class="view" id="v-work" aria-label="Experience">
+    <h2>Experience</h2>
+    <div class="card now"><div class="date">Sep 2026 – now</div><h3>Operations Manager</h3><p>Get Global Pass</p></div>
+    <div class="card"><div class="date">Aug 2025 – Aug 2026</div><h3>Senior Marketing Executive</h3><p>Mars International</p></div>
+    <div class="card"><div class="date">Dec 2024 – Jul 2025</div><h3>In-Charge</h3><p>Creators Hub</p></div>
+    <div class="card"><div class="date">Nov 2022 – Nov 2024</div><h3>Assistant Teacher</h3><p>Imam Bukhari Academy</p></div>
+  </section>
+
+  <section class="view" id="v-study" aria-label="Education">
+    <h2>Education</h2>
+    <div class="card"><div class="date">2023</div><h3>BA (Honours) in English</h3><p>National University, Govt. Hazi Mohammad Mohsin College</p></div>
+    <div class="card"><div class="date">2021</div><h3>Kamil (Masters) in Hadith</h3><p>Islamic Arabic University, Dhaka</p></div>
+    <div class="card"><div class="date">2019</div><h3>Fazil in BTIS</h3><p>Islamic Arabic University</p></div>
+    <div class="card"><div class="date">2016</div><h3>HSC (Alim), Humanities</h3><p>Darul Ulum Kamil Madrasah</p></div>
+    <div class="card"><div class="date">2014</div><h3>SSC (Dakhil), Humanities</h3><p>Mazidia Islamia Alim Madrasah</p></div>
+  </section>
+
+  <section class="view" id="v-skills" aria-label="Skills">
+    <h2>Skills</h2>
+    <div class="card"><h3>Graphic design</h3><p>Adobe Photoshop and Illustrator, trained at BISD, for visual design and layout.</p></div>
+    <div class="card"><h3>Office tools</h3><p>Microsoft Word, Excel and PowerPoint.</p></div>
+    <div class="card"><h3>Analysis and organization</h3><p>Data organization, foundational data analysis and problem-solving.</p></div>
+    <div class="card"><h3>Teamwork</h3><p>Reliable alone or in a team, including multicultural and multinational teams.</p></div>
+    <div class="sub">Languages</div>
+    <div class="row"><b>Bangla</b><span>Read, write, speak: high</span></div>
+    <div class="row"><b>English</b><span>Read, write: high. Speak: medium</span></div>
+  </section>
+
+  <section class="view" id="v-contact" aria-label="Contact">
+    <h2>Contact</h2>
+    <p class="muted">Chattogram, Bangladesh</p>
+    <a class="btn primary" href="mailto:sabithosain3@gmail.com">Email sabithosain3@gmail.com</a>
+    <a class="btn" href="tel:+8801952422679">Call +880 1952 422679</a>
+    <button class="btn" id="copy" type="button">Copy email address</button>
+    <div id="msg" role="status" aria-live="polite"></div>
+  </section>
+</main>
+
+<nav aria-label="Main">
+  <button data-v="home"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>Profile</button>
+  <button data-v="work"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M9 7V4h6v3M3 13h18"/></svg>Work</button>
+  <button data-v="study"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.500 6-3v-5"/></svg>Study</button>
+  <button data-v="skills"><svg viewBox="0 0 24 24"><path d="M12 3l2.600 5.600 6.100.7-4.500 4.200 1.200 6L12 16.600 6.600 19.500l1.200-6L3.300 9.300l6.100-.7z"/></svg>Skills</button>
+  <button data-v="contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 7 9-7"/></svg>Contact</button>
+</nav>
+
+<script>
+(function(){
+  var names=["home","work","study","skills","contact"];
+  var btns=document.querySelectorAll("nav button");
+  function show(){
+    var h=(location.hash||"").replace("#","");
+    if(names.indexOf(h)<0)h="home";
+    names.forEach(function(n){document.getElementById("v-"+n).classList.toggle("on",n===h)});
+    btns.forEach(function(b){
+      if(b.dataset.v===h)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");
+    });
+    document.getElementById("main").scrollTop=0;
+  }
+  btns.forEach(function(b){b.addEventListener("click",function(){location.hash=b.dataset.v})});
+  window.addEventListener("hashchange",show);
+  show();
+  document.getElementById("copy").addEventListener("click",function(){
+    var m=document.getElementById("msg"),mail="sabithosain3@gmail.com";
+    function ok(){m.textContent="Email address copied"}
+    function fail(){m.textContent="Copy failed. Email: "+mail}
+    try{
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(mail).then(ok,fail)}else{fail()}
+    }catch(e){fail()}
+  });
+})();
+</script>
+</body>
+</html>
